@@ -261,6 +261,17 @@ footer .brandline { display: flex; align-items: center; gap: 16px; }
 .recap h3 { font-size: 1.3rem; font-weight: 600; }
 .recap p { color: var(--muted); }
 .recap .recap-stats { color: var(--fg); font-weight: 600; }
+.gallery { margin-top: 10px; display: grid; gap: 10px; }
+.gallery-frame { position: relative; }
+.gallery-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; border: 2px solid var(--fg); border-radius: 16px; background: var(--track); scrollbar-width: none; }
+.gallery-track::-webkit-scrollbar { display: none; }
+.gallery-track figure { flex: none; width: 100%; margin: 0; scroll-snap-align: center; aspect-ratio: 4 / 3; }
+.gallery-track img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.gallery-btn { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; padding: 0; border-radius: 50%; border: 2px solid var(--fg); background: var(--yellow); color: var(--fg); font: inherit; font-size: 1.6rem; font-weight: 800; line-height: 1; cursor: pointer; display: grid; place-items: center; }
+.gallery-btn.prev { left: 10px; }
+.gallery-btn.next { right: 10px; }
+.gallery-btn:hover { filter: brightness(0.97); }
+.gallery-count { color: var(--fg); font-size: 0.9rem; font-weight: 600; text-align: center; }
 .quote { margin: 0; padding: 24px; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); display: grid; gap: 12px; align-content: start; }
 .quote p { font-size: 1.1rem; }
 .quote cite { font-style: normal; color: var(--muted); font-size: 0.9rem; }
@@ -293,6 +304,7 @@ footer strong { color: var(--fg); font-family: var(--font-display); font-size: 1
 }
 @media (prefers-reduced-motion: reduce) {
   .ring .fill { transition: none; }
+  .gallery-track { scroll-behavior: auto; }
 }
 </style>
 
@@ -364,7 +376,7 @@ footer strong { color: var(--fg); font-family: var(--font-display); font-size: 1
         <div class="section-head">
           <p class="label">Where the food goes</p>
           <h2>From our drives to local tables</h2>
-          <p>Everything we collect goes to the Northshore Food Pantry, which gets it to people who need it.</p>
+          <p>Everything we collect goes to the Hope Creek Mill Creek Community Food Bank and the Northshore Food Pantry, which get it to people who need it.</p>
         </div>
         <div class="flow">
           <div class="flow-box start">
@@ -373,8 +385,8 @@ footer strong { color: var(--fg); font-family: var(--font-display); font-size: 1
           </div>
           <div class="flow-arrow" aria-hidden="true">&rarr;</div>
           <div class="flow-box pantry">
-            <h3>Northshore Food Pantry</h3>
-            <p>Receives and sorts everything we collect.</p>
+            <h3>Local food banks</h3>
+            <p>Hope Creek&rsquo;s Mill Creek Community Food Bank and the Northshore Food Pantry receive and sort everything we collect.</p>
           </div>
           <div class="flow-arrow" aria-hidden="true">&rarr;</div>
           <div class="flow-dest">
@@ -400,12 +412,12 @@ footer strong { color: var(--fg); font-family: var(--font-display); font-size: 1
         </div>
         <div class="help">
           <article class="help-card">
-            <h3>Northshore Food Pantry</h3>
-            <p>Receives the food from our drives and gets it to Northshore schools, homeless shelters and food banks in the Bothell area.</p>
+            <h3>Our food bank partners</h3>
+            <p>Hope Creek&rsquo;s Mill Creek Community Food Bank and the Northshore Food Pantry receive the food from our drives and get it to schools, homeless shelters and food banks in the area.</p>
           </article>
           <article class="help-card">
             <h3>Apna Bazar</h3>
-            <p>Hosting our food drive on November 21 and 22, from 10 AM to 8 PM, in Bothell.</p>
+            <p>Hosted our food drive on November 21 and 22, from 10 AM to 8 PM, in Bothell.</p>
           </article>
           <article class="help-card">
             <h3>North Creek High School</h3>
@@ -511,15 +523,15 @@ footer strong { color: var(--fg); font-family: var(--font-display); font-size: 1
       <div class="drives">
         <p class="label">Upcoming drives</p>
         <article class="drive">
-          <div class="date" aria-hidden="true"><span>Nov</span><strong>21&ndash;22</strong></div>
+          <div class="date" aria-hidden="true"><span>Dec</span><strong>5&ndash;6</strong></div>
           <div class="drive-text">
-            <h2>Food drive at Apna Bazar</h2>
-            <p>Saturday, November 21 and Sunday, November 22</p>
-            <p class="addr">20710 Bothell Everett Hwy, Bothell, WA 98012</p>
+            <h2>Food drive at QFC</h2>
+            <p>Saturday, December 5 and Sunday, December 6</p>
+            <p class="addr">22833 Bothell Everett Hwy, Bothell, WA 98021</p>
             <p><strong>10 AM to 8 PM</strong> both days</p>
-            <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Apna+Bazar+20710+Bothell+Everett+Hwy+Bothell+WA+98012" target="_blank" rel="noopener">Get directions</a>
-            <a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Food+drive+at+Apna+Bazar&amp;dates=20261121T100000/20261121T200000&amp;ctz=America%2FLos_Angeles&amp;location=20710+Bothell+Everett+Hwy%2C+Bothell%2C+WA+98012&amp;details=NoEmptyPlatesNoEmptyPockets+food+drive.+Bring+non-perishable+food+and+care+package+items." target="_blank" rel="noopener">Add Nov 21 to calendar</a>
-            <a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Food+drive+at+Apna+Bazar&amp;dates=20261122T100000/20261122T200000&amp;ctz=America%2FLos_Angeles&amp;location=20710+Bothell+Everett+Hwy%2C+Bothell%2C+WA+98012&amp;details=NoEmptyPlatesNoEmptyPockets+food+drive.+Bring+non-perishable+food+and+care+package+items." target="_blank" rel="noopener">Add Nov 22 to calendar</a>
+            <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=QFC+22833+Bothell+Everett+Hwy+Bothell+WA+98021" target="_blank" rel="noopener">Get directions</a>
+            <a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Food+drive+at+QFC&amp;dates=20261205T100000/20261205T200000&amp;ctz=America%2FLos_Angeles&amp;location=22833+Bothell+Everett+Hwy%2C+Bothell%2C+WA+98021&amp;details=NoEmptyPlatesNoEmptyPockets+food+drive.+Bring+non-perishable+food+and+care+package+items." target="_blank" rel="noopener">Add Dec 5 to calendar</a>
+            <a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Food+drive+at+QFC&amp;dates=20261206T100000/20261206T200000&amp;ctz=America%2FLos_Angeles&amp;location=22833+Bothell+Everett+Hwy%2C+Bothell%2C+WA+98021&amp;details=NoEmptyPlatesNoEmptyPockets+food+drive.+Bring+non-perishable+food+and+care+package+items." target="_blank" rel="noopener">Add Dec 6 to calendar</a>
           </div>
         </article>
       </div>
@@ -575,11 +587,11 @@ footer strong { color: var(--fg); font-family: var(--font-display); font-size: 1
         </div>
         <article class="volunteer">
           <div class="volunteer-text">
-            <h3>Apna Bazar food drive</h3>
-            <p>Saturday, November 21 and Sunday, November 22, 10 AM to 8 PM</p>
-            <p>20710 Bothell Everett Hwy, Bothell, WA 98012</p>
+            <h3>QFC food drive</h3>
+            <p>Saturday, December 5 and Sunday, December 6, 10 AM to 8 PM</p>
+            <p>22833 Bothell Everett Hwy, Bothell, WA 98021</p>
           </div>
-          <a class="btn primary" href="https://tinyurl.com/Volunteering-Opportunity-Form" target="_blank" rel="noopener">Sign up to volunteer</a>
+          <a class="btn primary" href="https://tinyurl.com/QFC-VOLUNTEER-FORM" target="_blank" rel="noopener">Sign up to volunteer</a>
         </article>
         <p class="note">More volunteer opportunities will be posted here. Questions? <a href="#contact">Contact the team</a>.</p>
       </div>
@@ -595,7 +607,7 @@ footer strong { color: var(--fg); font-family: var(--font-display); font-size: 1
           <li><div><strong>Set a goal.</strong> Decide how many pounds of food or care packages you want, and how long the drive will run.</div></li>
           <li><div><strong>Spread the word.</strong> Share the date, the place and the list of items to bring.</div></li>
           <li><div><strong>Collect and count.</strong> Set out a box, sort what comes in, and keep a count of pounds and packages.</div></li>
-          <li><div><strong>Contact us.</strong> Reach out to our team so we can help coordinate getting your donations to the Northshore Food Pantry.</div></li>
+          <li><div><strong>Contact us.</strong> Reach out to our team so we can help coordinate getting your donations to the Hope Creek Mill Creek Community Food Bank and the Northshore Food Pantry.</div></li>
         </ol>
       </div>
 
@@ -611,11 +623,11 @@ footer strong { color: var(--fg); font-family: var(--font-display); font-size: 1
           </details>
           <details>
             <summary>Where do I drop off a donation?</summary>
-            <p>Our next drive is Saturday, November 21 and Sunday, November 22, from 10 AM to 8 PM, at Apna Bazar, 20710 Bothell Everett Hwy, Bothell, WA 98012. For other drop-off options, contact the team.</p>
+            <p>Our next drive is Saturday, December 5 and Sunday, December 6, from 10 AM to 8 PM, at QFC, 22833 Bothell Everett Hwy, Bothell, WA 98021. For other drop-off options, contact the team.</p>
           </details>
           <details>
             <summary>Where does the food go?</summary>
-            <p>Everything goes to the Northshore Food Pantry, which gives it to Northshore schools and to homeless shelters and food banks in the Bothell area.</p>
+            <p>Everything goes to the Hope Creek Mill Creek Community Food Bank and the Northshore Food Pantry, which give it to Northshore schools and to homeless shelters and food banks in the Bothell area.</p>
           </details>
           <details>
             <summary>Do I have to be a student to help?</summary>
@@ -676,13 +688,23 @@ var SITE = {
   foodGoal: 3000,          // pounds of food we want to collect
   foodCollected: 1039,        // pounds collected so far
   packageGoal: 300,        // care packages we want to assemble
-  packagesAssembled: 0,    // care packages assembled so far
+  packagesAssembled: 47,    // care packages assembled so far
   startDate: "2026-11-18",           // first day of our 30 days as "YYYY-MM-DD" (for example "2026-11-21"); fills in the day counter
   contactEmail: "",        // team email, shown on the Contact page when filled in
   instagram: "https://www.instagram.com/no.mpty.plates.no.mpty.pockets/",   // shown on the Contact page and footer, leave empty to hide
-  // Recaps appear on the Progress page. Remove the // at the start of the example, fill it in, and add one per drive.
+  // Recaps appear on the Progress page. Add one per drive, with a paragraph (text) and optional photos. Put a comma between recaps.
   updates: [
-    // { date: "November 21, 2026", title: "Apna Bazar food drive", text: "What happened at the drive.", pounds: 0, packages: 0 }
+    { date: "November 21 and 22, 2026", title: "Apna Bazar food drive",
+      text: "Our first food drive took place outside Apna Bazar in Bothell, from 10 AM to 8 PM on both days. Neighbors stopped by all weekend with rice, lentils, noodles, biscuits and cooking oil, and our team collected, counted and sorted everything at our table. Afterward, we packed it all up and brought it to the Hope Creek Mill Creek Community Food Bank and the Northshore Food Pantry. Thank you to everyone who donated, to Apna Bazar for hosting us, and to our volunteers.",
+      photos: [
+        { src: "photos/drive-1-table.jpg", alt: "Three team members at the donation table with the Donate Here poster" },
+        { src: "photos/drive-2-team.jpg", alt: "The team standing together at the donation table" },
+        { src: "photos/drive-3-table-smile.jpg", alt: "A team member smiling at the donation table" },
+        { src: "photos/drive-4-donations.jpg", alt: "Donated rice, lentils, noodles and biscuits laid out on the floor" },
+        { src: "photos/drive-5-sorting.jpg", alt: "A large pile of donated food waiting to be sorted" },
+        { src: "photos/drive-6-food-bank.jpg", alt: "Donations ready to be unloaded at the Hope Creek Mill Creek Community Food Bank" }
+      ] }
+    // Add more recaps the same way. Optional: pounds: 0, packages: 0, photos: [{ src: "photos/name.jpg", alt: "Describe the photo" }]
   ],
   // Kind words appear on the About page once you add at least one. Use real quotes with permission.
   quotes: [
@@ -883,6 +905,55 @@ var SITE = {
     wireCopy(byId("generalCopy"), byId("generalEmail"), SITE.contactEmail);
   }
 
+  /* Photo gallery with arrows (also swipe, scroll and left/right keys) */
+  function gallery(photos, title) {
+    var wrap = el("div", "gallery");
+    wrap.setAttribute("role", "region");
+    wrap.setAttribute("aria-roledescription", "carousel");
+    wrap.setAttribute("aria-label", "Photos from " + title);
+    var frame = el("div", "gallery-frame");
+    var track = el("div", "gallery-track");
+    track.tabIndex = 0;
+    photos.forEach(function (p, i) {
+      var fig = el("figure");
+      var img = document.createElement("img");
+      img.src = p.src;
+      img.alt = p.alt || "";
+      if (i > 0) img.loading = "lazy";
+      fig.appendChild(img);
+      track.appendChild(fig);
+    });
+    var count = el("div", "gallery-count", "Photo 1 of " + photos.length);
+    count.setAttribute("aria-live", "polite");
+    var cur = 0;
+    function go(i) {
+      cur = (i + photos.length) % photos.length;
+      track.scrollTo({ left: cur * track.clientWidth });
+    }
+    function btn(cls, label, glyph, step) {
+      var b = el("button", "gallery-btn " + cls, glyph);
+      b.type = "button";
+      b.setAttribute("aria-label", label);
+      b.addEventListener("click", function () { go(cur + step); });
+      return b;
+    }
+    track.addEventListener("scroll", function () {
+      if (!track.clientWidth) return;
+      cur = Math.round(track.scrollLeft / track.clientWidth);
+      count.textContent = "Photo " + (cur + 1) + " of " + photos.length;
+    });
+    track.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight") { e.preventDefault(); go(cur + 1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); go(cur - 1); }
+    });
+    frame.appendChild(track);
+    frame.appendChild(btn("prev", "Previous photo", "\u2039", -1));
+    frame.appendChild(btn("next", "Next photo", "\u203A", 1));
+    wrap.appendChild(frame);
+    wrap.appendChild(count);
+    return wrap;
+  }
+
   /* Drive recaps */
   var recaps = byId("recaps");
   if (!SITE.updates.length) {
@@ -900,6 +971,7 @@ var SITE = {
     if (u.pounds) stats.push(fmt(u.pounds) + " lbs of food");
     if (u.packages) stats.push(fmt(u.packages) + " care packages");
     if (stats.length) r.appendChild(el("p", "recap-stats", stats.join(" and ")));
+    if (u.photos && u.photos.length) r.appendChild(gallery(u.photos, u.title));
     recaps.appendChild(r);
   });
 

@@ -145,6 +145,8 @@ footer .brandline { display: flex; align-items: center; gap: 16px; }
 .help-card:nth-child(1) { background: var(--green); }
 .help-card:nth-child(2) { background: var(--blue); }
 .help-card:nth-child(3) { background: var(--yellow); }
+.partners { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.partners .help-card:nth-child(4) { background: var(--red); }
 .help-card h3 { font-size: 1.3rem; font-weight: 600; }
 .help-card p { color: var(--fg); }
 .help-card ul { margin: 0; padding-left: 1.1rem; display: grid; gap: 4px; }
@@ -342,7 +344,7 @@ footer strong { color: var(--fg); font-family: var(--font-display); font-size: 1
         <div class="goal pack">
           <span class="label">Goal 2</span>
           <span class="big" id="goalPack">300</span>
-          <span class="unit">care packages</span>
+          <span class="unit">care packages &middot; $4 each</span>
         </div>
       </div>
     </section>
@@ -361,7 +363,7 @@ footer strong { color: var(--fg); font-family: var(--font-display); font-size: 1
           </article>
           <article class="help-card">
             <h3>Care packages</h3>
-            <p>We put together packages of everyday essentials for people living in poverty.</p>
+            <p>We put together packages of everyday essentials for people living in poverty. Each care package costs $4, and we buy supplies in bulk so we can make many more packages.</p>
           </article>
           <article class="help-card">
             <h3>Student led</h3>
@@ -410,7 +412,7 @@ footer strong { color: var(--fg); font-family: var(--font-display); font-size: 1
           <h2>Thank you to the people behind our drives</h2>
           <p>These organizations help make our food drives possible.</p>
         </div>
-        <div class="help">
+        <div class="help partners">
           <article class="help-card">
             <h3>Our food bank partners</h3>
             <p>Hope Creek&rsquo;s Mill Creek Community Food Bank and the Northshore Food Pantry receive the food from our drives and get it to schools, homeless shelters and food banks in the area.</p>
@@ -418,6 +420,10 @@ footer strong { color: var(--fg); font-family: var(--font-display); font-size: 1
           <article class="help-card">
             <h3>Apna Bazar</h3>
             <p>Hosted our food drive on November 21 and 22, from 10 AM to 8 PM, in Bothell.</p>
+          </article>
+          <article class="help-card">
+            <h3>QFC</h3>
+            <p>Hosting our food drive on December 5 and 6, from 10 AM to 8 PM, at 22833 Bothell Everett Hwy in Bothell.</p>
           </article>
           <article class="help-card">
             <h3>North Creek High School</h3>
@@ -448,7 +454,7 @@ footer strong { color: var(--fg); font-family: var(--font-display); font-size: 1
           <p class="label">Why we made this</p>
           <h3>Why we started this nonprofit</h3>
           <p>NoEmptyPlatesNoEmptyPockets is a student-run nonprofit that runs food drives to fight hunger and poverty. We started it because too many people in our community go without enough food and basic necessities, and that affects their health and their daily lives. We wanted to turn that concern into real action.</p>
-          <p>It is also our HOSA project, a way for us to put service and community health into practice. Our goal is 3,000 pounds of food and 300 care packages in 30 days.</p>
+          <p>It is also our HOSA project, a way for us to put service and community health into practice. Our goal is 3,000 pounds of food and 300 care packages ($4 each) in 30 days.</p>
         </article>
       </div>
     </section>
@@ -466,7 +472,7 @@ footer strong { color: var(--fg); font-family: var(--font-display); font-size: 1
         <div class="deadline-big"><strong>30</strong><span>days</span></div>
         <div class="deadline-text">
           <h2>Our goal is to finish in 30 days</h2>
-          <p>3,000 pounds of food and 300 care packages, collected before the 30 days run out.</p>
+          <p>3,000 pounds of food and 300 care packages ($4 each), collected before the 30 days run out.</p>
           <div class="days" id="days" aria-hidden="true"></div>
           <p class="days-note" id="daysNote" hidden></p>
         </div>
@@ -494,7 +500,7 @@ footer strong { color: var(--fg); font-family: var(--font-display); font-size: 1
             <div class="pct" id="packPct">0%</div>
           </div>
           <div class="ring-text">
-            <h3>Care packages</h3>
+            <h3>Care packages ($4 each)</h3>
             <p class="count"><strong id="packNow">0</strong> of <span id="packGoal">300</span> packages</p>
           </div>
         </div>
@@ -548,7 +554,7 @@ footer strong { color: var(--fg); font-family: var(--font-display); font-size: 1
         </article>
         <article class="help-card">
           <h3>Build a care package</h3>
-          <p>Each package covers everyday needs that food alone does not.</p>
+          <p>Each care package costs $4 and covers everyday needs that food alone does not. We buy the items in bulk, so we can create a larger number of packages.</p>
           <ul>
             <li>Toothbrush and toothpaste</li>
             <li>Travel-size soap and shampoo</li>
@@ -565,7 +571,7 @@ footer strong { color: var(--fg); font-family: var(--font-display); font-size: 1
         <div class="section-head">
           <p class="label">Donate money</p>
           <h2>Fund a care package</h2>
-          <p>Can't give food or time? A cash donation helps us assemble care packages.</p>
+          <p>Can't give food or time? A cash donation helps us assemble care packages, which cost $4 each.</p>
         </div>
         <article class="cash">
           <div class="cash-qr">
@@ -573,8 +579,8 @@ footer strong { color: var(--fg); font-family: var(--font-display); font-size: 1
           </div>
           <div class="cash-text">
             <h3>Scan to donate</h3>
-            <p class="cash-price"><strong>$5</strong><span>fills one care package</span></p>
-            <p>Each care package costs $5, but any donation helps. Whatever you can give goes toward filling a package for someone who needs it.</p>
+            <p class="cash-price"><strong>$4</strong><span>fills one care package</span></p>
+            <p>Each care package costs $4, but any donation helps. We buy the items in bulk to create a larger number of care packages, so your donation goes further. Whatever you can give goes toward filling a package for someone who needs it.</p>
           </div>
         </article>
       </div>
@@ -620,6 +626,10 @@ footer strong { color: var(--fg); font-family: var(--font-display); font-size: 1
           <details>
             <summary>What can I donate?</summary>
             <p>Unopened, non-expired, non-perishable food such as canned vegetables, beans and soup, rice, pasta, peanut butter, and cereal. For care packages, we welcome toothbrushes, toothpaste, travel-size soap and shampoo, warm socks, and granola bars.</p>
+          </details>
+          <details>
+            <summary>How much does a care package cost?</summary>
+            <p>Each care package costs $4. We buy the items in bulk to create a larger number of packages, so any donation helps.</p>
           </details>
           <details>
             <summary>Where do I drop off a donation?</summary>

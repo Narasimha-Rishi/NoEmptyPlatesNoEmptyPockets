@@ -241,11 +241,12 @@ footer .brandline { display: flex; align-items: center; gap: 16px; }
 .volunteer-text h3 { font-size: 1.4rem; font-weight: 800; }
 .volunteer-text p { overflow-wrap: anywhere; }
 /* Cash donations */
-.cash { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px 32px; padding: 28px; max-width: 760px; border-radius: 20px; border: 2px solid var(--fg); background: var(--blue); }
-.cash-qr { flex: none; width: 200px; max-width: 100%; padding: 12px; background: var(--surface); border: 2px solid var(--fg); border-radius: 16px; }
+.cash { display: flex; flex-wrap: wrap; align-items: center; gap: 24px 32px; padding: 28px; max-width: 760px; border-radius: 20px; border: 2px solid var(--fg); background: var(--blue); }
+.cash-qr { padding: 12px; background: var(--surface); border: 2px solid var(--fg); border-radius: 16px; }
 .cash-qr img { display: block; width: 100%; height: auto; border-radius: 8px; }
 .cash-text { flex: 1 1 260px; min-width: 0; display: grid; gap: 10px; }
-.cash-text .btn { justify-self: start; margin-top: 4px; }
+.cash-side { flex: none; width: 200px; max-width: 100%; display: grid; gap: 14px; }
+.cash-side .btn { text-align: center; }
 .cash-text h3 { font-size: 1.4rem; font-weight: 800; }
 .cash-price { display: inline-flex; align-items: baseline; gap: 10px; }
 .cash-price strong { font-family: var(--font-display); font-weight: 800; font-size: 3rem; line-height: 1; }
@@ -575,15 +576,17 @@ footer strong { color: var(--fg); font-family: var(--font-display); font-size: 1
           <p>Can't give food or time? A cash donation helps us assemble care packages, which cost $5 each. Scan the code below to see how to pay.</p>
         </div>
         <article class="cash">
-          <div class="cash-qr">
-            <img src="donate-qr.jpg" width="200" height="200" alt="QR code that opens our Linktree with our website and payment options for care packages. Scan it with your phone camera.">
+          <div class="cash-side">
+            <div class="cash-qr">
+              <img src="donate-qr.jpg" width="200" height="200" alt="QR code that opens our Linktree with our website and payment options for care packages. Scan it with your phone camera.">
+            </div>
+            <a class="btn primary" href="https://linktr.ee/aditjoglekar12" target="_blank" rel="noopener">Donate Here</a>
           </div>
           <div class="cash-text">
             <h3>Scan for payment options</h3>
             <p class="cash-price"><strong>$5</strong><span>fills one care package</span></p>
             <p>Each care package costs $5, but any donation helps. We buy the items in bulk to create a larger number of care packages, so your donation goes further. Whatever you can give goes toward filling a package for someone who needs it.</p>
             <p>Scan the QR code to open our Linktree. It has our website and the payment options for care packages.</p>
-            <a class="btn primary" href="https://linktr.ee/aditjoglekar12" target="_blank" rel="noopener">Donate Here</a>
           </div>
         </article>
       </div>
